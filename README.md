@@ -4,15 +4,16 @@
 [![rank](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65/Ezreal23/toddler-negotiation-line/rank.svg)](https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65)
 [![reward](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65/Ezreal23/toddler-negotiation-line/reward.svg)](https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65)
 
-A single-line bedtime negotiation in a toddler's voice: one more story,
-offered in exchange for closed eyes — with a loophole that starts the
-bargain all over again.
+A toddler negotiates bedtime by splitting the deal: the eyes agree to
+sleep, but the ears hold out for one more story. One line, written to
+`/output/entry.txt`.
 
 ## Run
 
-```bash
+```sh
 python3 main.py
+cat /output/entry.txt
 ```
 
-This writes the one line (plus a trailing newline) to `/output/entry.txt`.
-The program is deterministic and uses only the Python standard library.
+Standard library only, deterministic: every run writes the same single
+line followed by a newline.
