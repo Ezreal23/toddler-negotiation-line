@@ -2,10 +2,7 @@
 
 from pathlib import Path
 
-LINE = (
-    "One more story, then I close my eyes. "
-    "If I open them, one more story again, okay?"
-)
+LINE = "Deal: my eyes will sleep, but my ears need one more story first."
 
 
 def main() -> None:
