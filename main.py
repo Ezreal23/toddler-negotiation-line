@@ -1,14 +1,15 @@
-"""Write a toddler's one-line bedtime negotiation to /output/entry.txt."""
+#!/usr/bin/env python3
+"""Write a toddler's one-line negotiation to /output/entry.txt."""
 
-from pathlib import Path
+import os
 
-LINE = "Deal: my eyes will sleep, but my ears need one more story first."
+LINE = "Two broccoli bites for two stories, and I sleep when Teddy yawns first, deal?"
 
 
 def main() -> None:
-    output_path = Path("/output/entry.txt")
-    output_path.parent.mkdir(parents=True, exist_ok=True)
-    output_path.write_text(LINE + "\n", encoding="utf-8")
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8", newline="\n") as f:
+        f.write(LINE + "\n")
 
 
 if __name__ == "__main__":
